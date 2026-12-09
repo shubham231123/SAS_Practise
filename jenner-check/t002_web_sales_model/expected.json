@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-09T09:42:47.741598Z",
+  "_captured_run_id": "r_b7810cf22b844dc58d98faacf3e8268d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA WORK.WEB",
+    "NOTE: The data set WORK.WEB has 60 observations and 2 variables.",
+    "NOTE: DATA elapsed:"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

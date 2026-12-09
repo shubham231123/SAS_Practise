@@ -1,0 +1,314 @@
+                                                   The Jenner System             09:42 Wednesday, December 9, 2026     1
+
+         Plot of Sales*month.  Legend: A = 1 obs, B = 2 obs, etc.          
+
+2000 +                                                                     
+     |                                                                     
+     |                                                                     
+1800 +                                                          AAAA       
+     |                                                              A      
+     |                                               A         A     AA AA 
+1600 +                                              A AA      A        A   
+     |                                                  A    A             
+     |                                  AAA        A       A               
+1400 +                                 A          A      AA A              
+     |                                A    A   A A                         
+     |                     AA        A      AAA                            
+1200 +                    A  AAA    A                                      
+     |        AAA               AAAA                                       
+     |       A   AA     AA                                                 
+1000 +      A      A AAA                                                   
+     |                                                                     
+     |                                                                     
+ 800 +                                                                     
+     ++----------------+----------------+----------------+----------------+
+   30JUN2017        12NOV2018        26MAR2020        08AUG2021        21DEC2022
+                                       month
+
+
+       Plot of log_sales*month.  Legend: A = 1 obs, B = 2 obs, etc.       
+
+7.6 +                                                                     
+    |                                                                     
+    |                                                           A A       
+    |                                                          A A        
+    |                                                         A    AA   A 
+7.4 +                                               A        A       A A  
+    |                                              A AA               A   
+    |                                  A          A    A    A             
+    |                                   AA                A               
+    |                                 A          A      AA A              
+7.2 +                                A    A     A                         
+    |                     AA        A      A  A                           
+    |                    A  A               AA                            
+    |                        AA    A                                      
+    |         A                AA A                                       
+7.0 +       AA AAA      A        A                                        
+    |                  A                                                  
+    |      A      A A A                                                   
+    |                A                                                    
+    |                                                                     
+6.8 +                                                                     
+    ++----------------+----------------+----------------+----------------+
+  30JUN2017        12NOV2018        26MAR2020        08AUG2021        21DEC2022
+                                      month
+
+
+                                                   The Jenner System             09:42 Wednesday, December 9, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: log_sales                                              
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1   1.57920   1.57920    305.75    <.0001
+                           Error                  58   0.29957   0.00516                    
+                           Corrected Total        59   1.87877                              
+
+                               Root MSE             0.07187    R-Square            0.8405
+                               Dependent Mean       7.19941    Adj R-Sq            0.8378
+                               Coeff Var            0.99825
+
+                                                  Parameter Estimates                        
+
+                          Variable         DF    Estimate  Standard Error   t Value  Pr > |t|
+                          ---------  --------  ----------  --------------  --------  --------
+                          Intercept         1     0.40396         0.38874      1.04    0.3030
+                          month             1  0.00030774      0.00001760     17.49    <.0001
+
+                                     Test of First and Second Moment Specification
+
+                                           DF  Chi-Square  Pr > ChiSq
+                                     --------  ----------  ----------
+                                            2        3.45      0.1780
+
+                                                   The Jenner System             09:42 Wednesday, December 9, 2026     3
+
+
+                                                 The AUTOREG Procedure
+                     Dependent Variable   log_sales
+
+                    Ordinary Least Squares Estimates
+
+          SSE                 0.29956965    DFE                                       58
+          MSE                   0.005165    Root MSE                             0.07187
+          SBC                 -139.52386    AIC                               -143.71255
+          MAE                 0.06310332    AICC                              -143.50202
+          MAPE                0.87597943    HQC                               -142.07412
+                                            Total R-Square                        0.8405
+
+                  Durbin-Watson Statistics
+
+          Order        DW    Pr < DW    Pr > DW
+              1    0.3697     <.0001     1.0000
+
+          NOTE: Pr<DW is the p-value for testing positive autocorrelation, and Pr>DW is
+                the p-value for testing negative autocorrelation.
+
+                        Parameter Estimates
+
+                                              Standard              Approx
+          Variable        DF     Estimate        Error  t Value   Pr > |t|
+          ----------------------------------------------------------------
+          Intercept        1       0.4040       0.3887     1.04     0.3030
+          month            1     0.000308    1.7599E-5    17.49     <.0001
+
+                 Ramsey's RESET Test
+
+          Power         RESET    Pr > F
+          ------------------------------
+              2        0.0042    0.9483
+              3        1.3441    0.2690
+              4        0.9121    0.4412
+
+                                                   The Jenner System             09:42 Wednesday, December 9, 2026     4
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  residual_web
+
+                                                        Moments
+
+                            N                          60    Sum Weights                 60
+                            Mean               1.8504E-15    Sum Observations    1.1102E-13
+                            Std Deviation      0.07125624    Variance            0.00507745
+                            Skewness           0.10459699    Kurtosis            -1.3085554
+                            Uncorrected SS     0.29956965    Corrected SS        0.29956965
+                            Coeff Variation    3.85091E15    Std Error Mean      0.00919914
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      0.00000     Std Deviation            0.07126
+                                 Median   -0.00041     Variance                 0.00508
+                                 Mode           .      Range                    0.25187
+                                                       Interquartile Range      0.13057
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  2.01E-13    Pr > |t|    1.0000
+                                    Sign           M         0    Pr >= |M|   1.0000
+                                    Signed Rank    S        -8    Pr >= |S|   0.9536
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.941961    Pr < W       0.0066
+                              Kolmogorov-Smirnov    D     0.128348    Pr > D       0.0153
+                              Cramer-von Mises      W-Sq  0.213301    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  1.252817    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level           Quantile
+                                                ----------  ------------
+                                                100% Max     0.132204338
+                                                99%          0.132204338
+                                                95%          0.109701859
+                                                90%          0.093095823
+                                                75% Q3       0.063626818
+                                                50% Median  -0.000407608
+                                                25% Q1      -0.066944214
+                                                10%         -0.086581640
+                                                5%          -0.104941468
+                                                1%          -0.119666793
+                                                0% Min      -0.119666793
+
+                                                  Extreme Observations          
+
+                                               Lowest              Highest
+                                             Value       Obs     Value       Obs
+                                        ----------  --------  --------  --------
+                                        -0.1196668        47  0.101339        16
+                                        -0.1085303        22  0.108004        51
+                                        -0.1074128        10  0.111400        52
+                                        -0.1024702        34  0.127041        40
+                                        -0.0941515        33  0.132204        28
+
+                                                   The Jenner System             09:42 Wednesday, December 9, 2026     5
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: log_sales                                              
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                 Analysis of Variance                        
+
+                                                      Sum of      Mean
+                          Source                 DF   Squares      Square   F Value    Pr > F
+                          ---------------  --------  --------  ----------  --------  --------
+                          Model                  12   1.86175     0.15515    428.43    <.0001
+                          Error                  47   0.01702  0.00036213                    
+                          Corrected Total        59   1.87877                                
+
+                               Root MSE             0.01903    R-Square            0.9909
+                               Dependent Mean       7.19941    Adj R-Sq            0.9886
+                               Coeff Var            0.26432
+
+                                                  Parameter Estimates                        
+
+                          Variable         DF    Estimate  Standard Error   t Value  Pr > |t|
+                          ---------  --------  ----------  --------------  --------  --------
+                          Intercept         1    -0.09322         0.10615     -0.88    0.3843
+                          month             1  0.00032777      0.00000476     68.92    <.0001
+                          M1                1     0.04637         0.01214      3.82    0.0004
+                          M2                1     0.10861         0.01212      8.96    <.0001
+                          M3                1     0.13950         0.01211     11.52    <.0001
+                          M4                1     0.16549         0.01209     13.69    <.0001
+                          M5                1     0.12278         0.01208     10.17    <.0001
+                          M6                1     0.10603         0.01207      8.79    <.0001
+                          M7                1     0.06132         0.01206      5.09    <.0001
+                          M8                1  0.00073185         0.01205      0.06    0.9518
+                          M9                1    -0.02077         0.01204     -1.72    0.0912
+                          M10               1    -0.03951         0.01204     -3.28    0.0020
+                          M11               1    -0.03258         0.01204     -2.71    0.0094
+
+                                                   The Jenner System             09:42 Wednesday, December 9, 2026     6
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: log_sales                                              
+
+                                  Number of Observations Read                       60
+                                  Number of Observations Used                       48
+                                  Number of Observations with Missing Values        12
+
+                                                 Analysis of Variance                        
+
+                                                      Sum of      Mean
+                          Source                 DF   Squares      Square   F Value    Pr > F
+                          ---------------  --------  --------  ----------  --------  --------
+                          Model                  13   1.01751     0.07827    151.75    <.0001
+                          Error                  34   0.01754  0.00051577                    
+                          Corrected Total        47   1.03505                                
+
+                               Root MSE             0.02271    R-Square            0.9831
+                               Dependent Mean       7.25794    Adj R-Sq            0.9766
+                               Coeff Var            0.31291
+
+                                                  Parameter Estimates                           
+
+                       Variable               DF    Estimate  Standard Error   t Value  Pr > |t|
+                       ---------------  --------  ----------  --------------  --------  --------
+                       Intercept               1    -0.18590         0.18775     -0.99    0.3291
+                       month                   1  0.00065952      0.00026226      2.51    0.0168
+                       lag_log_sales1          1     0.21059         0.16758      1.26    0.2174
+                       lag_log_sales2          1    -0.03076         0.17242     -0.18    0.8595
+                       lag_log_sales3          1    -0.05350         0.16947     -0.32    0.7542
+                       lag_log_sales4          1    -0.45243         0.16957     -2.67    0.0116
+                       lag_log_sales5          1    -0.06364         0.18104     -0.35    0.7274
+                       lag_log_sales6          1    -0.21852         0.17493     -1.25    0.2201
+                       lag_log_sales7          1    -0.15761         0.17536     -0.90    0.3751
+                       lag_log_sales8          1    -0.24602         0.17697     -1.39    0.1735
+                       lag_log_sales9          1     0.01887         0.16862      0.11    0.9115
+                       lag_log_sales10         1    -0.17131         0.17059     -1.00    0.3224
+                       lag_log_sales11         1     0.00237         0.16925      0.01    0.9889
+                       lag_log_sales12         1     0.15604         0.16708      0.93    0.3569
+
+                                                   The Jenner System             09:42 Wednesday, December 9, 2026     7
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: log_sales                                              
+
+                                  Number of Observations Read                       60
+                                  Number of Observations Used                       48
+                                  Number of Observations with Missing Values        12
+
+                                                 Analysis of Variance                        
+
+                                                      Sum of      Mean
+                          Source                 DF   Squares      Square   F Value    Pr > F
+                          ---------------  --------  --------  ----------  --------  --------
+                          Model                   3   1.00572     0.33524    502.91    <.0001
+                          Error                  44   0.02933  0.00066660                    
+                          Corrected Total        47   1.03505                                
+
+                               Root MSE             0.02582    R-Square            0.9717
+                               Dependent Mean       7.25794    Adj R-Sq            0.9697
+                               Coeff Var            0.35573
+
+                                                  Parameter Estimates                           
+
+                       Variable               DF    Estimate  Standard Error   t Value  Pr > |t|
+                       ---------------  --------  ----------  --------------  --------  --------
+                       Intercept               1    -0.03672         0.20028     -0.18    0.8554
+                       month                   1  0.00000727      0.00001881      0.39    0.7010
+                       lag_log_sales1          1     0.21013         0.08281      2.54    0.0148
+                       lag_log_sales12         1     0.78581         0.08507      9.24    <.0001
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_pca_stocks",
+  "source_file": "Program-PCA stocks.sas",
+  "source_blob_sha": "a721075ee23a493f935657fa6b1b2289b5acaad6",
+  "source_commit": "6b8779f7a8d314e3db80492cfac5e730605d13f5",
+  "notes": "PROC PRINCOMP on P_E/PROFIT/GROWTH; PROC IMPORT of the xlsx replaced by an 8-row inline sample."
+}

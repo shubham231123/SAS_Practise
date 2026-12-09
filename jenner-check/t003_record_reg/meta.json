@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_record_reg",
+  "source_file": "basic_db_mean_reg.sas",
+  "source_blob_sha": "5c2a052decd03c6c290ffd1da0a3057abcd53351",
+  "source_commit": "6b8779f7a8d314e3db80492cfac5e730605d13f5",
+  "notes": "DATA step with datalines then PROC REG salary=age; libname redirected to WORK; unrelated PROC MEANS omitted."
+}
