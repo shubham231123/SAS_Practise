@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_web_sales_model",
+  "source_file": "HW3_modelBuilding.sas",
+  "source_blob_sha": "fac34ecad4adb02a9eb1a2a032dbccb0be0c359a",
+  "source_commit": "6b8779f7a8d314e3db80492cfac5e730605d13f5",
+  "notes": "Monthly sales trend model (REG, AUTOREG, UNIVARIATE, lag/dummy regressions); xlsx import replaced by a 60-row inline sample; stepwise and ARIMA steps omitted."
+}

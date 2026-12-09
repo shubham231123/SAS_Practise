@@ -1,0 +1,130 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data web;
+5            input month : date9. Sales;
+6            format month date9.;
+7          datalines;
+68         ;
+69         run;
+NOTE: DATA WORK.WEB
+
+NOTE: Processing inline DATALINES (60 lines)
+
+NOTE: The data set WORK.WEB has 60 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+70
+71         data web;
+72         	set web;
+73
+74         	trend=_n_;
+75         	log_sales=log(Sales);
+76         	M1 = (put(month,monname3.)='Jan');
+77           	M2 = (put(month,monname3.)='Feb');
+78           	M3 = (put(month,monname3.)='Mar');
+79           	M4 = (put(month,monname3.)='Apr');
+80           	M5 = (put(month,monname3.)='May');
+81           	M6 = (put(month,monname3.)='Jun');
+82           	M7 = (put(month,monname3.)='Jul');
+83           	M8 = (put(month,monname3.)='Aug');
+84           	M9 = (put(month,monname3.)='Sep');
+85           	M10= (put(month,monname3.)='Oct');
+86           	M11= (put(month,monname3.)='Nov');
+87           	M12= (put(month,monname3.)='Dec');
+88
+89           	lag_log_sales1=lag(log_sales);
+90           	lag_log_sales2=lag2(log_sales);
+91           	lag_log_sales3=lag3(log_sales);
+92           	lag_log_sales4=lag4(log_sales);
+93           	lag_log_sales5=lag5(log_sales);
+94           	lag_log_sales6=lag6(log_sales);
+95           	lag_log_sales7=lag7(log_sales);
+96           	lag_log_sales8=lag8(log_sales);
+97           	lag_log_sales9=lag9(log_sales);
+98           	lag_log_sales10=lag10(log_sales);
+99           	lag_log_sales11=lag11(log_sales);
+100          	lag_log_sales12=lag12(log_sales);
+101
+102        Run;
+NOTE: DATA WORK.WEB
+
+
+NOTE: There were 60 observations read from the data set WORK.WEB.
+NOTE: The data set WORK.WEB has 60 observations and 28 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+103
+104
+105        Proc plot data=web;
+106        	plot sales*month;
+107        	plot log_sales*month;
+108        Run;
+109
+110        Proc Reg Data=web;
+NOTE: PROC PLOT data=WORK.WEB
+
+NOTE: PROC PLOT produced 2 plot(s) from 60 observations.
+111        	model log_sales=month / Spec;
+112        run;
+113
+114        /* Testing Linearity, Independence of residuals using Ramsey and DurbinWatson Tests respectively that are available as options in Autoreg procedure  */
+115
+116        Proc Autoreg Data=web;
+NOTE: PROC REG data=WORK.WEB
+
+117        	model log_sales=month / RESET dwprob;
+118        	output out=web r=residual_web;
+119        Run;
+NOTE: PROC AUTOREG data=WORK.WEB
+
+NOTE: The data set WORK.WEB has 60 observations and 29 variables.
+120        /* Testing for Normality of residuals stored in the web data  */
+121
+122        Proc univariate data=web normal;
+123        	var residual_web;
+124        Run;
+NOTE: PROC UNIVARIATE
+125
+126        Proc reg Data=web;
+127        	model log_sales=month M1-M11;
+128        	output out=web r=residual_web;
+129        Run;
+130
+131
+132        Proc reg Data=web;
+NOTE: PROC REG data=WORK.WEB
+
+NOTE: The data set WORK.WEB has 60 observations and 30 variables.
+133        	model log_sales=month lag_log_sales1-lag_log_sales12;
+134        	output out=web r=residual_web;
+135        Run;
+136
+137        Proc reg Data=web;
+NOTE: PROC REG data=WORK.WEB
+
+NOTE: The data set WORK.WEB has 60 observations and 31 variables.
+138        	model log_sales=month lag_log_sales1 lag_log_sales12;
+139        	output out=web r=residual_web;
+140        Run;
+141
+142        data web;
+NOTE: PROC REG data=WORK.WEB
+
+NOTE: The data set WORK.WEB has 60 observations and 32 variables.
+143        	set web;
+144        	log_log_sales=log(log_sales);
+145        run;
+NOTE: DATA WORK.WEB
+
+
+NOTE: There were 60 observations read from the data set WORK.WEB.
+NOTE: The data set WORK.WEB has 60 observations and 30 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+146
+147

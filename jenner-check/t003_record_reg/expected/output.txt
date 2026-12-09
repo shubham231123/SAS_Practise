@@ -1,0 +1,29 @@
+                                                   The Jenner System             09:42 Wednesday, December 9, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: salary                                               
+
+                                         Number of Observations Read         3
+                                         Number of Observations Used         3
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1   5785714   5785714      0.16    0.7579
+                           Error                   1  36214286  36214286                    
+                           Corrected Total         2  42000000                              
+
+                               Root MSE          6017.83065    R-Square            0.1378
+                               Dependent Mean   31000.00000    Adj R-Sq           -0.7245
+                               Coeff Var           19.41236
+
+                                                  Parameter Estimates                        
+
+                          Variable         DF    Estimate  Standard Error   t Value  Pr > |t|
+                          ---------  --------  ----------  --------------  --------  --------
+                          Intercept         1       41929           27562      1.52    0.3702
+                          age               1  -321.42857       804.16645     -0.40    0.7579
+

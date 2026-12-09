@@ -1,0 +1,37 @@
+                                                   The Jenner System             09:42 Wednesday, December 9, 2026     1
+
+                                                 The PRINCOMP Procedure
+
+                                                 Observations         8
+                                                 Variables            3
+
+                                                   Simple Statistics               
+
+                                                      P_E       PROFIT       GROWTH
+
+                                    Mean      11.50000000  5.875000000  4.250000000
+                                    StD        2.44948974  2.031009601  1.832250763
+
+                                                   Correlation Matrix          
+
+                                                        P_E    PROFIT    GROWTH
+
+                                         P_E         1.0000    0.9620    0.9231
+                                         PROFIT      0.9620    1.0000    0.8925
+                                         GROWTH      0.9231    0.8925    1.0000
+
+                                     Eigenvalues of the Correlation Matrix          
+
+                                      Eigenvalue  Difference  Proportion  Cumulative
+
+                                   1  2.85201525  2.73787630      0.9507      0.9507
+                                   2  0.11413895  0.08029315      0.0380      0.9887
+                                   3  0.03384580                  0.0113      1.0000
+
+                                                      Eigenvectors             
+
+                                                      Prin1     Prin2     Prin3
+
+                                         P_E       0.584201  -.232459  -.777607
+                                         PROFIT    0.578018  -.553413  0.599691
+                                         GROWTH    0.569741  0.799811  0.188939

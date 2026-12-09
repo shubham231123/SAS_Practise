@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-09T09:42:50.203969Z",
+  "_captured_run_id": "r_d07a9ea8bc9d4a67bdd426a7027dd3a4",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA WORK.RECORD",
+    "NOTE: The data set WORK.RECORD has 3 observations and 5 variables.",
+    "NOTE: DATA elapsed:"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
